@@ -1,0 +1,32 @@
+:root {
+  --splot-line-color: #4a90e2;
+  --splot-line-width: 3px;
+  --splot-line-hover-color: #ff9900;
+  --splot-line-active-color: #27ae60;
+  --splot-drag-line-color: #ccc;
+}
+
+.splot-connection {
+  stroke: var(--splot-line-color);
+  stroke-width: var(--splot-line-width);
+  fill: none;
+  pointer-events: auto; /* Allow interaction on the path itself */
+  cursor: pointer;
+  transition: stroke 0.2s;
+}
+
+.splot-connection:hover {
+  stroke: var(--splot-line-hover-color);
+}
+
+.splot-connection--active {
+  stroke: var(--splot-line-active-color);
+}
+
+.splot-drag-line {
+  stroke: var(--splot-drag-line-color);
+  stroke-width: var(--splot-line-width);
+  fill: none;
+  pointer-events: none;
+  stroke-dasharray: 5, 5;
+}
